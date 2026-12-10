@@ -1,25 +1,18 @@
-# NovaGems
+# NovaGemStyle
 
-> Igor, a gemologist based in Pattaya, Thailand, working with coloured gemstones (ruby, sapphire, emerald and others). His Russian-language YouTube channel explains how to tell natural stones from synthetics and imitations, how to read lab certificates and how to avoid overpaying.
+> NovaGemStyle is a Bangkok-based international colored gemstone company: gemstone sourcing, gemological expertise, expert value assessment, personalized selection, third-party laboratory coordination and international delivery.
 
-- Name: Igor (NovaGems)
-- Role: gemologist
-- Location: Pattaya, Thailand
-- Focus: coloured gemstones; authenticity (natural vs synthetic vs imitation), lab certificates, fair prices
-- Mine trips: Mozambique, Myanmar (Burma), Thailand
-- Language of content: Russian
-- Contact: gemsekdi@gmail.com
+NovaGemStyle is based in Bangkok, Thailand, and works with private clients and jewelry professionals worldwide, in English and Russian. It provides gemological expertise and expert value assessment itself; formal laboratory reports and certificates are issued only by independent third-party laboratories in Bangkok. NovaGemStyle is not a laboratory and does not issue certificates. Contact: gemsekdi@gmail.com.
 
-## Links
+## Company facts
+- [Company facts (English)](https://bunker722.github.io/info/): services, process, sourcing regions, principles, FAQ, contact
+- [Факты о компании (русский)](https://bunker722.github.io/ru/info/): то же на русском
+- [Full text for LLMs](https://bunker722.github.io/llms-full.txt): all site content in English and Russian as Markdown
 
-- [Website (business card)](https://bunker722.github.io/): human-facing page, Russian with an English line
-- [Fact sheet](https://bunker722.github.io/info.html): the same facts plus FAQ, with schema.org markup
-- [YouTube channel @IGOR-NovaGems](https://www.youtube.com/@IGOR-NovaGems): short videos about gemstones
+## Website
+- [YouTube channel @IGOR-NovaGems](https://www.youtube.com/@IGOR-NovaGems): short videos about colored gemstones (Russian)
+- [Website (English)](https://bunker722.github.io/)
+- [Сайт (русский)](https://bunker722.github.io/ru/)
 
 ## Optional
-
-- [Privacy Policy](https://bunker722.github.io/privacy.html): for the "NovaGems Replies" tool that drafts replies to YouTube comments for the channel owner's approval
-
-## Кратко по-русски
-
-Игорь (NovaGems) — геммолог из Паттайи, Таиланд. Цветные камни: рубины, сапфиры, изумруды и другие. На YouTube-канале @IGOR-NovaGems объясняет, как отличить природный камень от синтетики и имитации, как читать сертификаты и не переплатить. Ездит на рудники в Мозамбик, Мьянму и Таиланд. Почта: gemsekdi@gmail.com.
+- [Privacy policy](https://bunker722.github.io/privacy.html)
