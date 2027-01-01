@@ -2,8 +2,7 @@
 /* VOICE: quiet, formal luxury. IDEA: a jeweller's velvet tray under one beam of light.
    PICTURE: cut stones on obsidian, full-bleed hero. COLOUR: obsidian ground, warm ivory ink, gold hairlines, one ruby accent.
    TYPE: Bodoni Moda titles + Manrope text. LAYOUT: full-width bands, 1240px content, two-column reading. */
-@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Manrope:wght@400;500;600&display=swap');
-:root{color-scheme:dark;--bg:#0e0b0c;--bg2:#161112;--ink:#efebe6;--mut:#b2a799;--gold:#ceac64;--ruby:#a5273e;--ruby2:#c0334f;--line:#33282a;--serif:"Bodoni Moda",Georgia,serif}
+:root{color-scheme:dark;--bg:#0e0b0c;--bg2:#161112;--ink:#efebe6;--mut:#b2a799;--gold:#ceac64;--ruby:#a5273e;--ruby2:#c0334f;--line:#33282a;--serif:"Bodoni Moda","Playfair Display",Georgia,serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -105,4 +104,78 @@ p{margin:0 0 1em}
 .legal a{color:var(--mut)}
 @media(max-width:900px){.two,.net,.aud,.fg{grid-template-columns:1fr}.grid3,.steps{grid-template-columns:1fr 1fr}.note{grid-template-columns:1fr}.note .btn{grid-column:1;grid-row:auto;justify-self:start;margin-top:12px}.ph.tall{aspect-ratio:16/10}}
 @media(max-width:600px){.grid3,.steps,.grid2,.regions,.fr{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.hero{min-height:88vh}.hero::after{background:linear-gradient(0deg,rgba(14,11,12,.97) 30%,rgba(14,11,12,.55) 100%)}}
-</style></head><body><section class="band" style="min-height:70vh"><p class="kick">404</p><h2>Page not found · Страница не найдена</h2><p><a class="btn" href="/">NovaGemStyle</a></p></section></body></html>
+/* ---- living layer, guide pages ---- */
+.hero-bg img{animation:drift 26s ease-in-out infinite alternate;transform-origin:78% 50%;will-change:transform}
+@keyframes drift{to{transform:scale(1.07)}}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.hero-in{z-index:2}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*80ms)}
+.js .rv.in{opacity:1;transform:none}
+.srv,.grid2 article{position:relative;overflow:hidden}
+.srv::before,.grid2 article::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--x,50%) var(--y,0%),rgba(206,172,100,.16),transparent 70%);opacity:0;transition:opacity .35s;pointer-events:none}
+.srv:hover::before,.grid2 article:hover::before{opacity:1}
+.ph img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}.ph:hover img{transform:scale(1.05)}
+@supports (animation-timeline:view()){.strip img{height:130%;animation:par linear both;animation-timeline:view()}@keyframes par{from{transform:translateY(-22%)}to{transform:translateY(0)}}}
+/* stone picker */
+.pick{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center}
+.gem{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin:0 auto;background:radial-gradient(closest-side,color-mix(in srgb,var(--c2) 42%,transparent),transparent);transition:background .6s}
+.gem svg{width:100%;height:100%;overflow:visible}
+.gem polygon{transition:fill .7s;stroke:rgba(255,255,255,.16);stroke-width:.35}
+.gem .f1{fill:var(--c1)}.gem .f2{fill:var(--c2)}.gem .f3{fill:var(--c3)}
+.gem .tw{animation:tw 3.4s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.45}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px}
+.chips button{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px;background:transparent;border:1px solid var(--line);color:var(--ink);font:500 15px Manrope,sans-serif;cursor:pointer;transition:border-color .2s}
+.chips button i{width:12px;height:12px;transform:rotate(45deg);background:var(--k)}
+.chips button:hover{border-color:var(--mut)}.chips button[aria-pressed=true]{border-color:var(--gold);background:rgba(206,172,100,.1)}
+.pv h3{font-size:clamp(28px,3.4vw,40px)}
+.pv dl{margin:0 0 30px}.pv dl div{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:6px 24px;padding:13px 0;border-top:1px solid var(--line)}
+.pv dt{color:var(--mut);font-size:15px}.pv dd{margin:0}
+.pv{animation:fade .5s ease}@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+/* videos */
+.vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.vid{display:block;text-decoration:none;position:relative}
+.vid .po{position:relative;aspect-ratio:9/16;overflow:hidden;background:var(--bg2);display:block}
+.vid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s}
+.vid:hover img{transform:scale(1.06)}
+.vid .po::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,11,12,.93) 6%,rgba(14,11,12,.2) 58%)}
+.vid b{position:absolute;z-index:1;left:18px;right:14px;bottom:18px;font:400 21px/1.2 var(--serif);text-wrap:balance}
+.pl{position:absolute;z-index:1;right:16px;top:16px;width:48px;height:48px;border-radius:50%;background:var(--ruby);display:grid;place-items:center;transition:background .2s}
+.vid:hover .pl{background:var(--ruby2)}.pl::before{content:"";border-left:14px solid #fff;border-block:9px solid transparent;margin-left:4px}
+dialog.yt{border:0;padding:0;background:#000;width:min(94vw,48vh);height:min(85.4vh,167vw);max-height:none;overflow:visible}
+dialog.yt::backdrop{background:rgba(5,3,4,.88)}dialog.yt iframe{width:100%;height:100%;border:0;display:block}
+dialog.yt button{position:absolute;right:0;top:-48px;min-width:44px;height:44px;background:none;border:0;color:#fff;font:400 32px/1 Manrope,sans-serif;cursor:pointer}
+/* guide cards */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}
+.card{text-decoration:none;display:block}.card .im{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--bg2);margin-bottom:18px}
+.card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s}.card:hover img{transform:scale(1.05)}
+.card h3{margin-bottom:8px;font-size:22px}.card:hover h3{color:var(--gold)}.card p{color:var(--mut);font-size:15px;margin:0}
+/* article */
+.crumb{font-size:14px;color:var(--mut);margin-bottom:26px}.crumb a{color:var(--mut)}
+.ah{padding:clamp(36px,6vw,80px) max(4vw,16px) 0}.ah .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,80px);align-items:center}
+.ah h1{font-size:clamp(34px,4.6vw,56px);line-height:1.08}.ah .ld{font-size:clamp(17px,1.5vw,20px);color:#d9d2c9;margin:0}
+.ah figure{margin:0}.ah .im{aspect-ratio:4/5;max-height:600px;width:100%;overflow:hidden}.ah img{width:100%;height:100%;object-fit:cover;display:block;animation:drift 20s ease-in-out infinite alternate}
+.ah figcaption{font-size:13px;color:#8d8275;margin-top:8px}
+.art{max-width:760px;margin:0 auto;padding:clamp(40px,6vw,72px) max(4vw,16px)}@media(max-width:800px){.art{max-width:none}}
+.art p,.art li{font-size:17.5px;line-height:1.7;color:#ded7ce}.art h2{margin-top:1.7em;font-size:clamp(26px,3vw,34px)}
+.art a:not(.btn){color:var(--gold)}.art ul,.art ol{padding-left:1.3em}.art li{margin-bottom:.55em}.art li::marker{color:var(--gold)}
+.art strong{color:var(--ink);font-weight:600}
+.key{border:1px solid rgba(206,172,100,.45);background:rgba(206,172,100,.07);padding:24px 26px}.key p{margin:0;color:var(--ink)}.key h2{margin:0 0 8px;font-size:22px}
+.tw{overflow-x:auto}.art table{border-collapse:collapse;width:100%;font-size:16px}.art th{text-align:left;color:var(--gold);font-weight:600}.art th,.art td{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.auth{margin-top:56px;padding-top:22px;border-top:1px solid var(--line)}.auth p{margin:0;font-size:15px;color:var(--mut)}
+.cta{margin-top:48px;padding:32px;background:var(--bg2);border:1px solid var(--line)}.cta h2{margin:0 0 8px}
+.gp{padding-top:clamp(40px,6vw,72px)}.gp h1{font-size:clamp(36px,5vw,58px)}
+.hd .all{margin-top:8px}.all a{color:var(--gold)}
+@media(max-width:900px){.pick,.ah .in{grid-template-columns:1fr}.gem{max-width:300px}.cards{grid-template-columns:1fr 1fr}.ah .im{aspect-ratio:16/11}
+.vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(max(4vw,16px)*-1)!important;padding-inline:max(4vw,16px);scroll-padding-inline:max(4vw,16px)}.vid{flex:0 0 min(62vw,260px);scroll-snap-align:start}}
+@media(max-width:600px){.cards{grid-template-columns:1fr}.pv dl div{grid-template-columns:1fr;gap:0}.art th,.art td{font-size:15px;padding-right:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}#fx{display:none}}
+.hd .kick{color:var(--gold);max-width:none}
+.gem::after{content:"";position:absolute;inset:4.6%;border-radius:50%;pointer-events:none;background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.38) 48%,rgba(255,255,255,.06) 54%,transparent 62%) 0 0/300% 100%,radial-gradient(circle at 32% 24%,rgba(255,255,255,.28),transparent 42%),radial-gradient(circle at 66% 82%,rgba(0,0,0,.42),transparent 55%);animation:sheen 7s ease-in-out infinite}
+@keyframes sheen{0%,35%{background-position:100% 0,0 0,0 0}75%,100%{background-position:0 0,0 0,0 0}}
+.mm{display:none;position:relative}.mm summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;padding:0 4px;font-size:15px}.mm summary::-webkit-details-marker{display:none}
+.mm nav{position:absolute;right:0;top:54px;width:240px;background:var(--bg2);border:1px solid var(--line);padding:8px 0;display:grid;box-shadow:0 20px 50px rgba(0,0,0,.6)}.mm nav a{padding:12px 20px;text-decoration:none;font-size:16px}
+@media(max-width:1100px){.mm{display:block}}
+@media(max-width:700px){.hero{align-items:flex-start}.hero-bg{bottom:auto;height:400px}.hero-bg img{object-position:98% center;transform-origin:78% 50%}.hero::after{background:linear-gradient(180deg,rgba(14,11,12,.25) 0,transparent 120px,transparent 250px,var(--bg) 400px)}.hero-in{padding-top:350px}}
+img[src*="v-ruby"]{object-position:50% 10%}
+</style></head><body><section class="band" style="min-height:70vh"><p class="kick">404</p><script>if(location.pathname==="/info.html")location.replace("/info/")</script><h2>Page not found · Страница не найдена</h2><p><a class="btn" href="/">NovaGemStyle</a></p></section></body></html>

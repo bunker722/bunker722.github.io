@@ -9,6 +9,18 @@ NovaGemStyle is based in Bangkok, Thailand, and works with private clients and j
 - [Факты о компании (русский)](https://bunker722.github.io/ru/info/): то же на русском
 - [Full text for LLMs](https://bunker722.github.io/llms-full.txt): all site content in English and Russian as Markdown
 
+## Articles
+- [How to order a gemstone from Thailand](https://bunker722.github.io/guide/order-gemstone-from-thailand/): How to order a ruby, sapphire or another colored gemstone from Thailand: what to send, how selection works, when a laboratory report is needed and how the stone reaches you.
+- [Buying ruby in Thailand: how to avoid glass-filled stones](https://bunker722.github.io/guide/glass-filled-ruby/): Why tourists in Thailand are offered rubies filled with lead glass, how to recognise them and the one question to ask the seller before you pay.
+- [How to check a gemstone certificate](https://bunker722.github.io/guide/how-to-check-gemstone-certificate/): What to read in a laboratory report for ruby, sapphire or emerald, how to verify the number on the laboratory’s website and why a certificate alone does not protect you.
+- [Emerald: natural, synthetic or glass?](https://bunker722.github.io/guide/natural-or-synthetic-emerald/): How to tell natural emerald from synthetic emerald and glass: inclusions, bubbles, chevron growth and seed plates. What a loupe shows and what only a laboratory can say.
+- [Как заказать драгоценный камень из Таиланда](https://bunker722.github.io/ru/guide/kak-zakazat-kamen-iz-tailanda/): Как заказать рубин, сапфир или другой цветной камень из Таиланда: что написать, как идёт подбор, когда нужна лаборатория и как камень приезжает к вам.
+- [Рубин в Таиланде: как не купить камень со стеклом](https://bunker722.github.io/ru/guide/rubin-so-steklom/): Почему туристам в Таиланде продают рубины, залитые свинцовым стеклом, как их распознать и какой вопрос задать продавцу до покупки.
+- [Как проверить сертификат на драгоценный камень](https://bunker722.github.io/ru/guide/kak-proverit-sertifikat/): Что читать в сертификате на рубин, сапфир или изумруд, как проверить номер на сайте лаборатории и почему сертификат сам по себе не защищает от обмана.
+- [Изумруд: природный, выращенный или стекло?](https://bunker722.github.io/ru/guide/izumrud-prirodnyy-ili-sinteticheskiy/): Как отличить природный изумруд от синтетического и от стекла: включения, пузырьки, шевроны и затравка. Что видно в лупу, а что скажет только лаборатория.
+- [Какие камни в советских украшениях настоящие](https://bunker722.github.io/ru/guide/kamni-v-sovetskih-ukrasheniyah/): Янтарь, бриллианты, изумруды, гранаты, аметисты, александрит и рубин в бабушкиной шкатулке: что в СССР было природным, что выращивали и что подделывали стеклом.
+- [Как проверить бабушкин жемчуг](https://bunker722.github.io/ru/guide/kak-proverit-zhemchug/): Как отличить настоящий жемчуг от стекла и пластика дома, чем культивированный отличается от природного и как хранить жемчужные бусы.
+
 ## Website
 - [YouTube channel @IGOR-NovaGems](https://www.youtube.com/@IGOR-NovaGems): short videos about colored gemstones (Russian)
 - [Website (English)](https://bunker722.github.io/)
